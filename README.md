@@ -2,11 +2,20 @@
 
 [![Duration](https://img.shields.io/badge/Duration-2%20Days-orange)]()
 [![Labs](https://img.shields.io/badge/Labs-18%20Hands--On-purple)]()
-[![Version](https://img.shields.io/badge/Courseware-8.0-blue)]()
+[![Version](https://img.shields.io/badge/Courseware-8.2-blue)]()
 
-This repository contains the Version 8.0 materials for the two-day WSQ course
+This repository contains the Version 8.2 materials for the two-day WSQ course
 **Business Process Automation with Power Automate and Copilot Studio Agents**
 (`TGS-2022017524`).
+
+| Course detail | Information |
+|---|---|
+| Course code | `TGS-2022017524` |
+| Programme | WSQ |
+| Duration | 2 days / 16 hours, including 2 assessment hours |
+| Registration | [View course details and register](https://www.tertiarycourses.com.sg/wsq-business-process-automation-with-power-automate-and-copilot-studio-agents.html) |
+| Funding | Up to 70% course fee funding for eligible learners (e.g. SME employees, Mid-career Enhanced Subsidy). Eligibility and terms apply — see the course page. |
+| Provider | Tertiary Infotech Academy Pte Ltd |
 
 Every hands-on build in this course is made **entirely in the new Copilot Studio**
 (`copilotstudio.microsoft.com`, **New experience** on): workflows in the workflow designer,
